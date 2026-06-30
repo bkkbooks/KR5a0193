@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0193/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0193/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上泰清拔罪昇天寶懺
+  date: '2015-08-28 23:40:43.496066'
+  source:
+    repository: kanripo
+    path: KR5a0193
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0193_000-ZTDZ.yaml, hash: 'sha256:07caa9ed9dabedb925b8207681bbec2996902ccedf7c475769bcb97554a6b167'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0193_000-ZTDZ.markers.yaml, hash: 'sha256:e3db5d28842a9c611db60b022ce6cd4e3670f568381a52ffc7f919abfa5f3819'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0193_SJB_000-030514b
+    span:
+    - body
+    - 0
+    - 1126
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:4c66e609350274c3bbe20d7069bd5f4f39b527e97e94286cd9c4d39ca340cf40
